@@ -1,1 +1,1 @@
-# Counter app (/counter)
+# What is a Counter app
